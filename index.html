@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo de Educação Digital - 7º Ano - Mesquita</title>
+    <style>
+        :root {
+            --blue-primary: #004a8d; /* Pantone aproximado Prefeitura de Mesquita */
+            --blue-dark: #003366;
+            --accent-gold: #f29400;
+            --light-gray: #f4f4f4;
+            --white: #ffffff;
+            --text-dark: #333333;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-gray);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--blue-primary);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--accent-gold);
+        }
+
+        .dev-info {
+            font-size: 0.9rem;
+            margin-top: 10px;
+            background: var(--blue-dark);
+            padding: 10px;
+            display: inline-block;
+            border-radius: 5px;
+        }
+
+        nav {
+            background: var(--blue-dark);
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            color: var(--blue-primary);
+            border-bottom: 2px solid var(--blue-primary);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            text-transform: uppercase;
+        }
+
+        .skill-card {
+            background: var(--white);
+            border-left: 5px solid var(--accent-gold);
+            margin-bottom: 30px;
+            padding: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .skill-code {
+            font-weight: bold;
+            color: var(--blue-dark);
+            background: #eef2f7;
+            padding: 5px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .explanation {
+            font-style: italic;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+
+        .activities-box {
+            background-color: #fffde7;
+            border: 1px solid #ffe57f;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .activities-box h4 {
+            margin-top: 0;
+            color: #827717;
+        }
+
+        .link-button {
+            display: inline-block;
+            background-color: var(--blue-primary);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .link-button:hover {
+            background-color: var(--blue-dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--blue-dark);
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Matriz Curricular: 7º Ano</h1>
+    <p>Educação Digital e Pensamento Computacional - Mesquita/RJ</p>
+    <div class="dev-info">
+        Desenvolvedora: Verônica Silveira | e-mail: dacostaveronica19@gmail.com
+    </div>
+</header>
+
+<nav>
+    <a href="#pensamento">Pensamento Computacional</a>
+    <a href="#mundo">Mundo Digital</a>
+    <a href="#cultura">Cultura Digital</a>
+    <a href="#erer">Relações Étnico-Raciais</a>
+</nav>
+
+<div class="container">
+
+    <h2 id="pensamento" class="section-title">Eixo: Pensamento Computacional</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07C001</span>
+        <h3>Programação usando registros e matrizes</h3>
+        <p><strong>Habilidade:</strong> Criar soluções de problemas usando registros e matrizes unidimensionais para descrever e automatizar informações.</p>
+        <div class="explanation">
+            <strong>Explicação:</strong> Estruturas de dados como o "registro" permitem agrupar várias informações de um objeto (ex: dados de um aluno) em um único bloco.
+        </div>
+        <p><strong>Exemplo Prático:</strong> Programa que lê dados de um documento de identidade e calcula a idade.</p>
+        
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Banco de Dados Humano:</strong> Alunos criam fichas de papel (registros) com Nome, Cor Favorita e Idade. Depois, organizam-se fisicamente no pátio seguindo critérios (ex: todos da cor azul à esquerda).</li>
+                <li><strong>Vetor de Cadeiras:</strong> Numerar 10 cadeiras. Colocar objetos nelas. Pedir que um aluno "recupere o dado da posição 4", simulando o acesso a uma matriz unidimensional.</li>
+                <li><strong>Gabarito Cooperativo:</strong> Criar um gabarito de papel para uma prova fictícia. Alunos trocam "cartões de resposta" e usam uma lógica de comparação simples para contar acertos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07CO02</span>
+        <h3>Programação / Análise de programas</h3>
+        <p><strong>Habilidade:</strong> Analisar programas para detectar e remover erros (depuração).</p>
+        <p><strong>Exemplo Prático:</strong> Monitorar a execução de um programa, parando e reiniciando para encontrar falhas.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>O Robô Cego:</strong> Um aluno é o robô e deve atravessar a sala. Outro dá os comandos. Se o robô bater na mesa, o grupo deve "analisar o código" (comando) e corrigir a instrução.</li>
+                <li><strong>Caça ao Erro no Quadro:</strong> O professor escreve uma receita de bolo com um passo logicamente errado. Os alunos devem identificar onde a lógica falha.</li>
+                <li><strong>Teste de Mesa em Papel:</strong> Fornecer um pequeno algoritmo escrito e pedir que os alunos preencham uma tabela com o valor das variáveis a cada passo.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07CO04</span>
+        <h3>Propriedades de grafos</h3>
+        <p><strong>Habilidade:</strong> Explorar propriedades básicas de grafos (nós, conexões, pontes).</p>
+        <p><strong>Exemplo Prático:</strong> Analisar a conexão entre usuários em uma rede social ou rotas de entrega em um mapa.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Rede de Barbante:</strong> Alunos seguram pontas de barbante conectando-se a quem conhecem na sala, visualizando a formação de um grafo social.</li>
+                <li><strong>Mapa de Entregas:</strong> Desenhar pontos (vértices) no chão representando bairros de Mesquita e linhas (arestas) representando ruas. Alunos devem achar o caminho mais curto.</li>
+                <li><strong>Coloração de Mapas:</strong> Desafio de colorir um mapa impresso sem que áreas adjacentes tenham a mesma cor, introduzindo a lógica de grafos.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07COMESQ01</span>
+        <h3>Programação com Registros e Matrizes (Local)</h3>
+        <p><strong>Habilidade:</strong> Processar dados sobre a diversidade étnico-cultural de Mesquita (indígenas, africanos e estrangeiros).</p>
+        <a href="https://dacostaveronica19-cpu.github.io/missaomesquita/" class="link-button" target="_blank">Acessar: A Jornada do Explorador</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Inventário Cultural:</strong> Alunos entrevistam familiares sobre origens e criam uma "matriz" no quadro com os dados coletados.</li>
+                <li><strong>Mapa da Memória:</strong> Criar um mural onde cada "registro" é um ponto histórico de Mesquita com sua herança étnica descrita.</li>
+                <li><strong>Algoritmo da História:</strong> Criar um fluxograma de decisão que leve o usuário a conhecer um herói local baseado em suas escolhas.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 id="mundo" class="section-title">Eixo: Mundo Digital</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07CO06</span>
+        <h3>Protocolos de comunicação</h3>
+        <p><strong>Habilidade:</strong> Compreender o papel de protocolos para a transmissão consistente de dados.</p>
+        <p><strong>Exemplo Prático:</strong> Brincadeira de "telefone sem fio" com regras estritas de repetição para garantir a mensagem.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Telefone sem Fio com Protocolo:</strong> Definir que a mensagem só pode ser passada se o receptor repetir uma palavra-chave de confirmação (ACK).</li>
+                <li><strong>Alfabeto de Sinais:</strong> Criar um protocolo de luz (usando lanterna de celular ou espelho) para transmitir letras simples entre o início e o fim do corredor.</li>
+                <li><strong>Protocolo de Papel:</strong> Simular o envio de um arquivo "quebrado" em envelopes numerados. O receptor deve organizá-los na ordem correta para ler a mensagem.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07COMESQ02</span>
+        <h3>Protocolos e Segurança Cibernética Antirracista</h3>
+        <p><strong>Habilidade:</strong> Relacionar criptografia e proteção de dados à defesa de direitos humanos e denúncia de racismo.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/guardiao-de-dados/" class="link-button" target="_blank">Acessar: A denúncia de Dona Sandra</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Criptografia Quilombola:</strong> Criar um código de substituição de letras (Cifra de César) inspirado em símbolos de resistência para trocar mensagens secretas na sala.</li>
+                <li><strong>Teatro de Privacidade:</strong> Encenar situações onde compartilhar uma senha pode prejudicar a segurança de um grupo de ativismo.</li>
+                <li><strong>Dicionário de Códigos:</strong> Alunos criam seus próprios "protocolos de segurança" para reportar injustiças de forma anônima e segura.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 id="cultura" class="section-title">Eixo: Cultura Digital</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07CO10 / EF07COMESQ03</span>
+        <h3>Sustentabilidade e Ética nas Redes</h3>
+        <p><strong>Habilidade:</strong> Identificar impactos do lixo eletrônico e promover empatia contra o cyberbullying e racismo.</p>
+        <a href="https://dacostaveronica19-cpu.github.io/descarteeletronicos/" class="link-button" target="_blank">Acessar: A Jornada de Ana Luísa</a>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Museu do Lixo Eletrônico:</strong> Pedir que alunos tragam cabos ou aparelhos quebrados de casa para analisar os componentes e discutir o descarte correto em Mesquita.</li>
+                <li><strong>Campanha de Cartazes:</strong> Criar cartazes manuais para a escola alertando sobre os perigos do racismo nas redes sociais.</li>
+                <li><strong>Círculo de Empatia:</strong> Debate mediado sobre casos reais (preservando anonimato) de exclusão digital ou ofensas em grupos de WhatsApp.</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2 id="erer" class="section-title">Eixo: Relações Étnico-Raciais e Tecnologias</h2>
+
+    <div class="skill-card">
+        <span class="skill-code">EF07ERERMESQ01</span>
+        <h3>Territorialidade e Resistência</h3>
+        <p><strong>Habilidade:</strong> Analisar a formação de Mesquita e as rotas de resistência quilombola e indígena.</p>
+        <p><strong>Exemplo Prático:</strong> Mapear antigos portos ou caminhos de escoamento de produção que utilizavam mão de obra escravizada.</p>
+        <div class="activities-box">
+            <h4>Sugestões para sala com poucos recursos:</h4>
+            <ul>
+                <li><strong>Cartografia Social:</strong> Em um mapa impresso da Baixada Fluminense, os alunos devem marcar locais de resistência histórica conhecidos na comunidade.</li>
+                <li><strong>Tecnologias Ancestrais:</strong> Pesquisar e desenhar ferramentas de agricultura ou construção criadas por africanos escravizados, reconhecendo-as como tecnologia.</li>
+                <li><strong>Linha do Tempo Gigante:</strong> Usar um barbante e pregadores no varal da sala para situar eventos da história de Mesquita sob a perspectiva da agência negra.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Currículo de Mesquita - Secretaria Municipal de Educação</p>
+    <p>Desenvolvido por Verônica Silveira</p>
+</footer>
+
+</body>
+</html>
